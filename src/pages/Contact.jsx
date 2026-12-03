@@ -1,140 +1,25 @@
-import emailjs from "@emailjs/browser";
-import { Canvas } from "@react-three/fiber";
-import { Suspense, useRef, useState } from "react";
+import { Canvas } from '@react-three/fiber'
+import { Suspense } from 'react'
 
-import { Fox } from "../models";
-import useAlert from "../hooks/useAlert";
-import { Alert, Loader } from "../components";
+import { Fox } from '../models'
+import { Loader } from '../components'
+import { GTD_URL } from '../constants'
 
 const Contact = () => {
-  const formRef = useRef();
-  const [form, setForm] = useState({ name: "", email: "", message: "" });
-  const { alert, showAlert, hideAlert } = useAlert();
-  const [loading, setLoading] = useState(false);
-  const [currentAnimation, setCurrentAnimation] = useState("idle");
-
-  const handleChange = ({ target: { name, value } }) => {
-    setForm({ ...form, [name]: value });
-  };
-
-  const handleFocus = () => setCurrentAnimation("walk");
-  const handleBlur = () => setCurrentAnimation("idle");
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setLoading(true);
-    setCurrentAnimation("hit");
-
-    emailjs
-      .send(
-        import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
-        {
-          from_name: form.name,
-          to_name: "Kevin",
-          from_email: form.email,
-          to_email: "kevin.ouali@gmail.com",
-          message: form.message,
-        },
-        import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
-      )
-      .then(
-        () => {
-          setLoading(false);
-          showAlert({
-            show: true,
-            text: "Merci de votre message 😃",
-            type: "success",
-          });
-
-          setTimeout(() => {
-            hideAlert(false);
-            setCurrentAnimation("idle");
-            setForm({
-              name: "",
-              email: "",
-              message: "",
-            });
-          }, [3000]);
-        },
-        (error) => {
-          setLoading(false);
-          console.error(error);
-          setCurrentAnimation("idle");
-
-          showAlert({
-            show: true,
-            text: "Je n'ai pas reçu votre message 😢",
-            type: "danger",
-          });
-        }
-      );
-  };
-
   return (
     <section className="relative flex lg:flex-row flex-col max-container h-[100vh]">
-      {alert.show && <Alert {...alert} />}
-
       <div className="flex-1 min-w-[50%] flex flex-col">
-        <h1 className="head-text">Contactez-Moi</h1>
+        <h1 className="head-text">Retour à Vice City</h1>
 
-        <form
-          ref={formRef}
-          onSubmit={handleSubmit}
-          className="w-full flex flex-col gap-7 mt-14"
-        >
-          <label className="text-black-500 font-semibold">
-            Nom
-            <input
-              type="text"
-              name="name"
-              className="input"
-              placeholder="Nom"
-              required
-              value={form.name}
-              onChange={handleChange}
-              onFocus={handleFocus}
-              onBlur={handleBlur}
-            />
-          </label>
-          <label className="text-black-500 font-semibold">
-            Email
-            <input
-              type="email"
-              name="email"
-              className="input"
-              placeholder="E-mail"
-              required
-              value={form.email}
-              onChange={handleChange}
-              onFocus={handleFocus}
-              onBlur={handleBlur}
-            />
-          </label>
-          <label className="text-black-500 font-semibold">
-            Votre Message
-            <textarea
-              name="message"
-              rows="4"
-              className="textarea"
-              placeholder="Dîtes-moi tout..."
-              value={form.message}
-              onChange={handleChange}
-              onFocus={handleFocus}
-              onBlur={handleBlur}
-            />
-          </label>
+        <p className="mt-5 text-slate-500">
+          Ce portfolio est une archive de mes réalisations de 2023. Pour me
+          contacter et découvrir mes projets actuels, rendez-vous sur Grand
+          Theft Developer.
+        </p>
 
-          <button
-            type="submit"
-            disabled={loading}
-            className="btn"
-            onFocus={handleFocus}
-            onBlur={handleBlur}
-          >
-            {loading ? "Envoi..." : "Valider"}
-          </button>
-        </form>
+        <a href={GTD_URL} className="btn mt-8 text-center">
+          Grand Theft Developer
+        </a>
       </div>
 
       <div className="lg:w-1/2 w-full lg:h-auto md:h-[550px] h-[350px]">
@@ -158,7 +43,7 @@ const Contact = () => {
 
           <Suspense fallback={<Loader />}>
             <Fox
-              currentAnimation={currentAnimation}
+              currentAnimation="idle"
               position={[0.5, 0.35, 0]}
               rotation={[12.629, -0.6, 0]}
               scale={[0.5, 0.5, 0.5]}
@@ -167,7 +52,7 @@ const Contact = () => {
         </Canvas>
       </div>
     </section>
-  );
-};
+  )
+}
 
-export default Contact;
+export default Contact

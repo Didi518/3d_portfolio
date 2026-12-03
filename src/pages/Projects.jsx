@@ -1,14 +1,12 @@
-import { Link } from "react-router-dom";
-
-import { projects } from "../constants";
-import { arrow } from "../assets/icons";
-import CTA from "../components/CTA";
+import { GTD_URL, projects } from '../constants'
+import { arrow } from '../assets/icons'
+import CTA from '../components/CTA'
 
 const Projects = () => {
   return (
     <section className="max-container">
       <h1 className="head-text">
-        Mes{" "}
+        Mes{' '}
         <span className="blue-gradient_text font-semibold drop-shadow">
           Projets
         </span>
@@ -16,10 +14,9 @@ const Projects = () => {
 
       <div className="mt-5 flex flex-col gap-3 text-slate-500">
         <p>
-          Passionné, j'ai participé à de nombreux projets. En voici quelques uns
-          qui me tiennent particulièrement à coeur. Ils sont open-source,
-          n'hésitez pas à explorer les codes et à partager vos éventuelles idées
-          pour des futurs travaux. Votre collaboration est la bienvenue!
+          Retrouvez ici une sélection de mes réalisations de 2023. Pour
+          découvrir mes projets récents et mon parcours actuel, rendez-vous sur
+          Grand Theft Developer.
         </p>
       </div>
 
@@ -43,14 +40,14 @@ const Projects = () => {
               </h4>
               <p className="mt-2 text-slate-500">{project.description}</p>
               <div className="mt-5 flex items-center gap-2 font-poppins">
-                <Link
-                  to={project.link}
+                <a
+                  href={GTD_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-semibold text-blue-600"
                 >
-                  Lien Direct
-                </Link>
+                  Portfolio actuel
+                </a>
                 <img
                   src={arrow}
                   alt="Flèche"
@@ -66,7 +63,7 @@ const Projects = () => {
 
       <CTA />
     </section>
-  );
-};
+  )
+}
 
-export default Projects;
+export default Projects

@@ -1,17 +1,18 @@
-import { Link } from "react-router-dom";
+import { GTD_URL } from '../constants'
 
 const CTA = () => {
   return (
     <section className="cta">
       <p className="cta-text">
-        Une idée de projet en tête ? <br className="sm:block hidden" />
-        Développons le ensemble!
+        Découvrez mon portfolio actuel
+        <br className="sm:block hidden" />
+        Grand Theft Developer
       </p>
-      <Link to="/contact" className="btn">
-        Contact
-      </Link>
+      <a href={GTD_URL} className="btn">
+        Découvrir
+      </a>
     </section>
-  );
-};
+  )
+}
 
-export default CTA;
+export default CTA

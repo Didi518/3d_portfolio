@@ -1,4 +1,4 @@
-import { alionax, meta, shopify, tesla } from "../assets/images";
+import { alionax, meta, shopify, tesla } from '../assets/images'
 import {
   car,
   contact,
@@ -24,211 +24,213 @@ import {
   tailwindcss,
   threads,
   typescript,
-} from "../assets/icons";
+} from '../assets/icons'
+
+export const GTD_URL = 'https://grand-theft-portfolio-ten.vercel.app/'
 
 export const skills = [
   {
     imageUrl: css,
-    name: "CSS",
-    type: "Frontend",
+    name: 'CSS',
+    type: 'Frontend',
   },
   {
     imageUrl: express,
-    name: "Express",
-    type: "Backend",
+    name: 'Express',
+    type: 'Backend',
   },
   {
     imageUrl: git,
-    name: "Git",
-    type: "Gestionnaire de Versions",
+    name: 'Git',
+    type: 'Gestionnaire de Versions',
   },
   {
     imageUrl: github,
-    name: "GitHub",
-    type: "Gestionnaire de Versions",
+    name: 'GitHub',
+    type: 'Gestionnaire de Versions',
   },
   {
     imageUrl: html,
-    name: "HTML",
-    type: "Frontend",
+    name: 'HTML',
+    type: 'Frontend',
   },
   {
     imageUrl: javascript,
-    name: "JavaScript",
-    type: "Frontend",
+    name: 'JavaScript',
+    type: 'Frontend',
   },
   {
     imageUrl: mongodb,
-    name: "MongoDB",
-    type: "Database",
+    name: 'MongoDB',
+    type: 'Database',
   },
   {
     imageUrl: motion,
-    name: "Motion",
-    type: "Animation",
+    name: 'Motion',
+    type: 'Animation',
   },
   {
     imageUrl: mui,
-    name: "Material-UI",
-    type: "Frontend",
+    name: 'Material-UI',
+    type: 'Frontend',
   },
   {
     imageUrl: nextjs,
-    name: "Next.js",
-    type: "Frontend",
+    name: 'Next.js',
+    type: 'Frontend',
   },
   {
     imageUrl: nodejs,
-    name: "Node.js",
-    type: "Backend",
+    name: 'Node.js',
+    type: 'Backend',
   },
   {
     imageUrl: react,
-    name: "React",
-    type: "Frontend",
+    name: 'React',
+    type: 'Frontend',
   },
   {
     imageUrl: redux,
-    name: "Redux",
+    name: 'Redux',
     type: "Gestionnaire d'Etats",
   },
   {
     imageUrl: sass,
-    name: "Sass",
-    type: "Frontend",
+    name: 'Sass',
+    type: 'Frontend',
   },
   {
     imageUrl: tailwindcss,
-    name: "Tailwind CSS",
-    type: "Frontend",
+    name: 'Tailwind CSS',
+    type: 'Frontend',
   },
   {
     imageUrl: typescript,
-    name: "TypeScript",
-    type: "Frontend",
+    name: 'TypeScript',
+    type: 'Frontend',
   },
-];
+]
 
 export const experiences = [
   {
-    title: "Développeur Prestashop",
-    company_name: "Alionax",
+    title: 'Développeur Prestashop',
+    company_name: 'Alionax',
     icon: alionax,
-    iconBg: "#accbe1",
-    date: "Avril 2021 - Juillet 2021",
+    iconBg: '#accbe1',
+    date: 'Avril 2021 - Juillet 2021',
     points: [
-      "Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.",
-      "Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.",
-      "Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.",
-      "Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.",
+      'Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.',
+      'Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.',
+      'Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.',
+      'Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.',
     ],
   },
   {
-    title: "Développeur Web React/Express",
-    company_name: "Simplon",
+    title: 'Développeur Web React/Express',
+    company_name: 'Simplon',
     icon: tesla,
-    iconBg: "#fbc3bc",
-    date: "Jan 2021 - Feb 2022",
+    iconBg: '#fbc3bc',
+    date: 'Jan 2021 - Feb 2022',
     points: [
-      "Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.",
-      "Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.",
-      "Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.",
-      "Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.",
+      'Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.',
+      'Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.',
+      'Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.',
+      'Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.',
     ],
   },
   {
-    title: "Développeur Web",
-    company_name: "Simplon",
+    title: 'Développeur Web',
+    company_name: 'Simplon',
     icon: shopify,
-    iconBg: "#b7e4c7",
-    date: "Jan 2022 - Jan 2023",
+    iconBg: '#b7e4c7',
+    date: 'Jan 2022 - Jan 2023',
     points: [
-      "Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.",
-      "Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.",
-      "Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.",
-      "Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.",
+      'Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.',
+      'Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.',
+      'Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.',
+      'Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.',
     ],
   },
   {
-    title: "Développeur Fullstack",
-    company_name: "Simplon",
+    title: 'Développeur Fullstack',
+    company_name: 'Simplon',
     icon: meta,
-    iconBg: "#a2d2ff",
-    date: "Jan 2023 - Present",
+    iconBg: '#a2d2ff',
+    date: 'Jan 2023 - Present',
     points: [
-      "Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.",
-      "Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.",
-      "Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.",
-      "Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.",
+      'Développer et maintenir des applications web en utilisant Prestashop et d’autres technologies connexes.',
+      'Collaborer avec des équipes interfonctionnelles comprenant des designers, des chefs de produit et d’autres développeurs pour créer des produits de haute qualité.',
+      'Mettre en œuvre un design réactif et assurer la compatibilité entre les navigateurs.',
+      'Participer aux revues de code et fournir des commentaires constructifs aux autres développeurs.',
     ],
   },
-];
+]
 
 export const socialLinks = [
   {
-    name: "Contact",
+    name: 'Contact',
     iconUrl: contact,
-    link: "/contact",
+    link: '/contact',
   },
   {
-    name: "GitHub",
+    name: 'GitHub',
     iconUrl: github,
-    link: "https://github.com/Didi518",
+    link: 'https://github.com/Didi518',
   },
   {
-    name: "LinkedIn",
+    name: 'LinkedIn',
     iconUrl: linkedin,
-    link: "https://www.linkedin.com/in/ko-/",
+    link: 'https://www.linkedin.com/in/ko-/',
   },
-];
+]
 
 export const projects = [
   {
     iconUrl: pricewise,
-    theme: "btn-back-red",
-    name: "Kevflix",
+    theme: 'btn-back-red',
+    name: 'Kevflix',
     description:
-      "Une encyclopédie des médias films/séries TV basée sur The Movie Database, en MERN stack.",
-    link: "https://github.com/Didi518/KevFlix",
+      'Une encyclopédie des médias films/séries TV basée sur The Movie Database, en MERN stack.',
+    link: 'https://github.com/Didi518/KevFlix',
   },
   {
     iconUrl: threads,
-    theme: "btn-back-green",
-    name: "Blog App",
+    theme: 'btn-back-green',
+    name: 'Blog App',
     description:
-      "Une application de blog utilisant @tiptap toolkit éditeur de text et de code.",
-    link: "https://github.com/Didi518/MERN-Blog-App/tree/main",
+      'Une application de blog utilisant @tiptap toolkit éditeur de text et de code.',
+    link: 'https://github.com/Didi518/MERN-Blog-App/tree/main',
   },
   {
     iconUrl: car,
-    theme: "btn-back-blue",
-    name: "Discord Clone Full Stack",
+    theme: 'btn-back-blue',
+    name: 'Discord Clone Full Stack',
     description:
-      "Designé à la Discord, une application sociale utilisant web-socket pour les chats, dropzone pour les partages de fichiers et livekit pour les visios. Développer sous Next 13.",
-    link: "https://github.com/Didi518/next13-discord/tree/main",
+      'Designé à la Discord, une application sociale utilisant web-socket pour les chats, dropzone pour les partages de fichiers et livekit pour les visios. Développer sous Next 13.',
+    link: 'https://github.com/Didi518/next13-discord/tree/main',
   },
   {
     iconUrl: snapgram,
-    theme: "btn-back-pink",
-    name: "Full Stack InstaChat",
+    theme: 'btn-back-pink',
+    name: 'Full Stack InstaChat',
     description:
       "Une inspiration d'Instagram et de Snapchat. Appli complète rassemblant les fonctionnalités des deux fameux réseaux sociaux. Codé avec Typescript.",
-    link: "https://github.com/Didi518/instachat",
+    link: 'https://github.com/Didi518/instachat',
   },
   {
     iconUrl: estate,
-    theme: "btn-back-black",
-    name: "Spotify",
+    theme: 'btn-back-black',
+    name: 'Spotify',
     description:
-      "Développé sous Next 13, cette application est un clone de spotify, comprend un stockage de fichiers musicaux, permettant la création de playlists et bien plus encore.",
-    link: "https://github.com/Didi518/nextjs-spotify-2.0",
+      'Développé sous Next 13, cette application est un clone de spotify, comprend un stockage de fichiers musicaux, permettant la création de playlists et bien plus encore.',
+    link: 'https://github.com/Didi518/nextjs-spotify-2.0',
   },
   {
     iconUrl: summiz,
-    theme: "btn-back-yellow",
-    name: "Make Me Trip",
+    theme: 'btn-back-yellow',
+    name: 'Make Me Trip',
     description:
       "Application full stack qui m'a permis de valider ma montée en compétence et à obtenir ma certification. Appli réplique d'une agence de voyage codée en MERN Stack intégrant Stripe et Redux notemment.",
-    link: "https://github.com/Didi518/Make-Me-Trip",
+    link: 'https://github.com/Didi518/Make-Me-Trip',
   },
-];
+]

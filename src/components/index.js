@@ -1,7 +1,6 @@
-import Alert from "./Alert";
-import CTA from "./CTA";
-import Loader from "./Loader";
-import Navbar from "./Navbar";
-import HomeInfo from "./HomeInfo";
+import CTA from './CTA'
+import Loader from './Loader'
+import Navbar from './Navbar'
+import HomeInfo from './HomeInfo'
 
-export { Alert, CTA, Loader, Navbar, HomeInfo };
+export { CTA, Loader, Navbar, HomeInfo }
